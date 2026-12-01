@@ -12,7 +12,7 @@ const C = {
 };
 const btn =
   "inline-flex h-12 items-center justify-center rounded-xl px-6 text-[15px] font-semibold transition active:scale-[.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3867F5]";
-const primary = `${btn} bg-[#3867F5] text-white hover:bg-[#2852D9] dark:bg-[#5B84FF] dark:hover:bg-[#7A9BFF]`;
+const primary = `${btn} bg-[#3867F5] text-white hover:brightness-110 dark:bg-[#5B84FF] dark:hover:bg-[#7A9BFF]`;
 const ghost = `${btn} border ${C.line} ${C.surf} ${C.text} hover:border-[#3867F5]`;
 const h2 = `${C.text} max-w-[17ch] text-[length:clamp(30px,4.4vw,52px)] font-semibold leading-[1.05] tracking-[-0.04em]`;
 const lead = `${C.body} mt-5 max-w-[54ch]`;

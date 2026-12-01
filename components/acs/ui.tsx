@@ -13,7 +13,7 @@ export const C = {
 };
 export const btn =
   "inline-flex h-12 items-center justify-center rounded-xl px-6 text-[15px] font-semibold transition active:scale-[.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3867F5]";
-export const primary = `${btn} bg-[#3867F5] text-white hover:bg-[#2852D9] dark:bg-[#5B84FF] dark:hover:bg-[#7A9BFF]`;
+export const primary = `${btn} bg-[#3867F5] text-white hover:brightness-110 dark:bg-[#5B84FF] dark:hover:bg-[#7A9BFF]`;
 export const ghost = `${btn} border ${C.line} ${C.surf} ${C.text} hover:border-[#3867F5]`;
 export const h2 = `${C.text} text-[length:clamp(30px,4.4vw,52px)] font-semibold leading-[1.05] tracking-[-0.04em]`;
 export const wrap = "mx-auto max-w-[1160px] px-6";
