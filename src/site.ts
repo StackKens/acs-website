@@ -1,7 +1,7 @@
 const trimTrailingSlash = (url: string) => url.replace(/\/+$/, '');
 
 export const APP_URL = trimTrailingSlash(
-  import.meta.env.VITE_APP_URL ?? 'https://vexel-acs-platform.onrender.com'
+  import.meta.env.VITE_APP_URL ?? 'https://sernik-acs-platform.onrender.com'
 );
 
 export const appLoginUrl = `${APP_URL}/login`;

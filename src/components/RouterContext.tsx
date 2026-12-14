@@ -58,7 +58,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     } catch {
       // ignore storage errors
     }
-    return 'light';
+    return 'dark';
   });
   const [isSignInOpen, setIsSignInOpen] = useState(false);
 

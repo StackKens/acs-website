@@ -1,8 +1,0 @@
-{
-  "name": "sernik-acs — Academic Cloud System",
-  "description": "School management platform built for primary schools in Uganda. Manage attendance, pupil records, fees in UGX, term report cards, and parent communication.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
